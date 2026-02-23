@@ -1,0 +1,43 @@
+%%writefile .gitignore
+# System directories
+lost+found/
+
+# Jupyter/IPython config
+.jupyter/
+.ipython/
+.ipynb_checkpoints/
+.virtual_documents/
+
+# User config
+.local/
+.config/
+.cache/
+.gitconfig
+
+# Model files (large - stored in MinIO)
+nlu-distilbert-finetuned/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Data files (fetched from MinIO)
+intents.json
+
+# Generated artifacts (logged to MLflow)
+labels.json
+intent_distribution.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Environment
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
